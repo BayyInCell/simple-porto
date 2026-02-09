@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Gema Rais</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Portfolio Saya</h1>
+            <nav>
+                <ul>
+                    <button id="theme-toggle" style="background:none; border:none; cursor:pointer; font-size:1.2rem;">🌙</button>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <p class="subtitle">Hai, nama saya</p>
+                <h2>Gema Rais Akbar Pratama</h2>
+                <p class="description">Mahasiswa Teknik Informatika Universitas Siliwangi yang antusias mempelajari Software Engineering dan Web Development.</p>
+                <button onclick="scrollToContact()" class="btn-primary">Hubungi Saya</button>
+            </div>
+            <div class="hero-image">
+                <img src="assets/image.jpg" alt="Foto Profil">
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section-gray">
+        <div class="container">
+            <h3 class="section-title">About Me</h3>
+            <p class="text-center">Saya adalah seorang mahasiswa yang gemar memecahkan masalah melalui kode. Saya memiliki ketertarikan khusus pada pengembangan aplikasi web dan game development.</p>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <h3 class="section-title">Skills</h3>
+            <div class="skills-grid">
+                <div class="skill-card">HTML & CSS</div>
+                <div class="skill-card">JavaScript</div>
+                <div class="skill-card">UI/UX Design</div>
+                <div class="skill-card">Problem Solving</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section-gray">
+        <div class="container">
+            <h3 class="section-title">Latest Projects</h3>
+            <div class="project-grid">
+                <div class="project-card">
+                    <h4>Sistem Manajemen</h4>
+                    <p>Aplikasi web untuk manajemen stok barang sederhana.</p>
+                </div>
+                <div class="project-card">
+                    <h4>Web Portofolio</h4>
+                    <p>Website statis yang dibangun dengan HTML, CSS, dan JS.</p>
+                </div>
+                <div class="project-card">
+                    <h4>Tugas Kuliah</h4>
+                    <p>Membuat web sederhana untuk menyelesaikan project akhir.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container text-center">
+            <h3 class="section-title">Contact Me</h3>
+            <p>Tertarik bekerja sama? Silakan hubungi saya melalui media sosial.</p>
+            
+            <div class="social-links">
+                <a href="https://github.com/BayyInCell" target="_blank" class="social-btn github-btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-github"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                    GitHub
+                </a>
+
+                <a href="https://www.instagram.com/gemmprtm?utm_source=qr&igsh=ZWkxaHczY3A3NXc5" target="_blank" class="social-btn instagram-btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-instagram"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                    Instagram
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Portofolio Gema Rais.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
